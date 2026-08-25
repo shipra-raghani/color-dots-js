@@ -1,0 +1,27 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.buttons {
+  display: flex;
+  gap: 4px;
+  padding: 20px;
+}
+.buttons button {
+  padding: 8px 25px;
+  background-color: rgb(233, 118, 31);
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+}
+.buttons button:disabled {
+  cursor: not-allowed;
+}
+.circle {
+  width: 20px;
+  height: 20px;
+  display: block;
+  border: none;
+  border-radius: 50%;
+}
